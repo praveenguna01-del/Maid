@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeMaster & MaidEase — Premium Domestic Placement & Staffing Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" onclick="switchView('home')">
+                <span class="logo-icon">🧹</span>
+                <span>Home<span style="color: var(--primary);">Master</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a class="nav-link active" onclick="switchView('home')">Home</a></li>
+                <li><a class="nav-link" onclick="switchView('maids')">Browse Maids</a></li>
+                <li><a class="nav-link" onclick="switchView('services')">Services</a></li>
+                <li><a class="nav-link" onclick="switchView('pricing')">Pricing</a></li>
+                <li><a class="nav-link" onclick="switchView('about')">About Us</a></li>
+                <li><a class="nav-link" onclick="switchView('wishlist')">Wishlist ❤️ <span id="wishlistCount" style="background:var(--primary); color:white; padding:1px 7px; border-radius:10px; font-size:11px;">0</span></a></li>
+                <li><a class="nav-link" onclick="switchView('bookings')">My Bookings</a></li>
+                <li><a class="nav-link" onclick="switchView('admin')" style="border: 1px dashed var(--primary);">Admin Portal 🔒</a></li>
+                <li><a class="nav-link btn-quote" onclick="switchView('login')" id="authNavBtn">Sign In / Register</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- FLOATING QUICK SUPPORT WITH REAL SYMBOLS -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919876543210" target="_blank" class="float-btn whatsapp" title="Chat on WhatsApp">
+            <svg width="28" height="28" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        </a>
+        <a href="tel:+919876543210" class="float-btn call" title="Call Agency Hotline">
+            <svg width="26" height="26" fill="currentColor" viewBox="0 0 24 24"><path d="M20 15.55l-3.32-1.33c-.76-.31-1.63.02-1.99.73l-1.01 1.61c-2.48-1.32-4.51-3.35-5.83-5.83l1.61-1.01c.71-.36 1.04-1.23.73-1.99l-1.33-3.32c-.39-.96-1.48-1.43-2.45-1.12l-2.08.68c-.98.32-1.63 1.24-1.63 2.27 0 9.39 7.61 17 17 17 1.03 0 1.95-.65 2.27-1.63l.68-2.08c.31-.97-.16-2.06-1.12-2.45z"/></svg>
+        </a>
+    </div>
+
+    <!-- VIEW: HOME -->
+    <section id="view-home" class="view active">
+        <div class="hero-section">
+            <div class="hero-container">
+                <div>
+                    <div class="hero-badge">⚡ Fast and efficient service</div>
+                    <h1>Your Trusted Partner for Home Clean Solutions</h1>
+                    <p>We take pride in our attention to detail and commitment to customer satisfaction. Hire professional background-verified maids & cleaners instantly.</p>
+                    <div class="hero-btns">
+                        <a onclick="switchView('maids')" class="btn-primary-custom">Request Service</a>
+                        <a onclick="switchView('about')" class="btn-secondary-custom">Discover More</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img class="hero-main-img" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&auto=format&fit=crop" alt="HomeMaster Professional Cleaner">
+                </div>
+            </div>
+        </div>
+
+        <!-- PILLARS SECTION -->
+        <div class="pillars-section">
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <div class="pillar-icon">🛡️</div>
+                    <h3>Trustworthiness</h3>
+                    <p>Building trust with clients by being transparent, honest, and reliable in all interactions, including respecting privacy.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">👍</div>
+                    <h3>Professionalism</h3>
+                    <p>Conducting all cleaning tasks with professionalism, including arriving on time, adhering to safety standards.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">⭐</div>
+                    <h3>Customer Satisfaction</h3>
+                    <p>Prioritizing the needs and preferences of customers and striving to exceed their expectations.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SERVICES SECTION -->
+        <div class="section">
+            <div class="section-header">
+                <h2>We Take Pride for Our Services</h2>
+                <p>Explore our comprehensive array of professional home care and domestic cleaning solutions tailored for modern residences.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card dark-theme">
+                    <div class="service-card-body">
+                        <h3>Regular Home Cleaning <button class="arrow-btn" onclick="switchView('maids')">↗</button></h3>
+                        <p>Conducting all cleaning tasks with professionalism, including arriving on time.</p>
+                    </div>
+                    <div class="service-img-container">
+                        <img class="service-img" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&auto=format&fit=crop" alt="Regular Cleaning">
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-body">
+                        <h3>Deep Cleaning <button class="arrow-btn" onclick="switchView('maids')">↗</button></h3>
+                        <p>Intensive sanitation, kitchen degreasing, and appliance scrubbing.</p>
+                    </div>
+                    <div class="service-img-container">
+                        <img class="service-img" src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?w=600&auto=format&fit=crop" alt="Deep Cleaning">
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-body">
+                        <h3>Move-In/Out Cleaning <button class="arrow-btn" onclick="switchView('maids')">↗</button></h3>
+                        <p>Comprehensive property turnover cleaning for hassle-free relocations.</p>
+                    </div>
+                    <div class="service-img-container">
+                        <img class="service-img" src="https://images.unsplash.com/photo-1603712725038-e9333ae8fccd?w=600&auto=format&fit=crop" alt="Move In Out">
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-body">
+                        <h3>Expert Cooking Assistant <button class="arrow-btn" onclick="switchView('maids')">↗</button></h3>
+                        <p>Experienced multi-cuisine home chefs for healthy and hygienic daily meal preparation.</p>
+                    </div>
+                    <div class="service-img-container">
+                        <img class="service-img" src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&auto=format&fit=crop" alt="Expert Cooking">
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-card-body">
+                        <h3>Baby Care & Nanny <button class="arrow-btn" onclick="switchView('maids')">↗</button></h3>
+                        <p>Certified childcare specialists trained in toddler safety, engagement, and nurturing support.</p>
+                    </div>
+                    <div class="service-img-container">
+                        <img class="service-img" src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=600&auto=format&fit=crop" alt="Baby Care">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FEATURED MAIDS -->
+        <div class="section" style="background: white; border-radius: 30px; box-shadow: 0 10px 40px rgba(0,0,0,0.02); margin-bottom: 60px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 35px;">
+                <h2 style="font-size: 28px; font-weight: 800;">Featured Top Rated Maids</h2>
+                <button class="btn-details" onclick="switchView('maids')">View Full Directory →</button>
+            </div>
+            <div class="grid" id="featuredMaidsGrid"></div>
+        </div>
+    </section>
+
+    <!-- VIEW: BROWSE MAIDS & DIRECTORY -->
+    <section id="view-maids" class="view">
+        <div class="section">
+            <div class="section-header">
+                <h2>Complete Verified Maid Directory</h2>
+                <p>Filter through verified domestic help by skill, location, service type, and salary range.</p>
+            </div>
+            
+            <!-- Filters Toolbar -->
+            <div class="filter-toolbar">
+                <input type="text" id="filterKeyword" class="form-control" placeholder="Search by name or skill..." oninput="applyFilters()">
+                <select id="filterCategory" class="form-control" onchange="applyFilters()">
+                    <option value="">All Categories</option>
+                    <option value="Cleaning">Cleaning</option>
+                    <option value="Cooking">Cooking</option>
+                    <option value="Baby Care">Baby Care</option>
+                    <option value="Elder Care">Elder Care</option>
+                </select>
+                <select id="filterLocation" class="form-control" onchange="applyFilters()">
+                    <option value="">All Locations</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Delhi">Delhi</option>
+                    <option value="Bangalore">Bangalore</option>
+                    <option value="Hyderabad">Hyderabad</option>
+                </select>
+                <select id="filterType" class="form-control" onchange="applyFilters()">
+                    <option value="">Full-time / Part-time</option>
+                    <option value="Full-time">Full-time</option>
+                    <option value="Part-time">Part-time</option>
+                </select>
+            </div>
+
+            <div class="grid" id="fullMaidsGrid"></div>
+        </div>
+    </section>
+
+    <!-- VIEW: SERVICES CATALOG -->
+    <section id="view-services" class="view">
+        <div class="section">
+            <div class="section-header">
+                <h2>Our Specialized Solutions</h2>
+                <p>Explore all professional categories designed to maintain pristine home standards.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card dark-theme" onclick="filterByCategory('Cleaning')">
+                    <div class="service-card-body">
+                        <h3>Regular & Deep Cleaning ↗</h3>
+                        <p>Daily dusting, sweeping, sanitizing, and stubborn stain removal.</p>
+                    </div>
+                    <div class="service-img-container">
+                        <img class="service-img" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&auto=format&fit=crop">
+                    </div>
+                </div>
+                <div class="service-card" onclick="filterByCategory('Cooking')">
+                    <div class="service-card-body">
+                        <h3>Expert Multi-Cuisine Cooking ↗</h3>
+                        <p>Experienced home chefs for healthy, customized daily meals.</p>
+                    </div>
+                    <div class="service-img-container">
+                        <img class="service-img" src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&auto=format&fit=crop">
+                    </div>
+                </div>
+                <div class="service-card" onclick="filterByCategory('Baby Care')">
+                    <div class="service-card-body">
+                        <h3>Certified Nanny & Baby Care ↗</h3>
+                        <p>Trusted childcare professionals with infant safety training.</p>
+                    </div>
+                    <div class="service-img-container">
+                        <img class="service-img" src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=600&auto=format&fit=crop">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIEW: PRICING PACKAGES -->
+    <section id="view-pricing" class="view">
+        <div class="section">
+            <div class="section-header">
+                <h2>Special Pricing Package</h2>
+                <p>No Hidden Charges. Transparent monthly and annual packages.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Residential</h3>
+                    <div class="price-tag">₹15,000 <span style="font-size:14px; color:var(--text-muted)">/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>✓ Daily Floor Cleaning</li>
+                        <li>✓ Bathroom Sanitization</li>
+                        <li>✓ Utensil & Kitchen Care</li>
+                        <li>✓ Bedroom Dusting</li>
+                    </ul>
+                    <button class="btn-primary-custom" onclick="switchView('maids')">Get Service</button>
+                </div>
+                <div class="pricing-card popular">
+                    <span class="pricing-badge">Most Popular</span>
+                    <h3>Full Household Package</h3>
+                    <div class="price-tag">₹25,000 <span style="font-size:14px; color:#b2c9c4">/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>✓ Comprehensive Deep Cleaning</li>
+                        <li>✓ Expert Cooking Assistant</li>
+                        <li>✓ Flexible Shift Timing</li>
+                        <li>✓ Free Replacement Guarantee</li>
+                    </ul>
+                    <button class="btn-primary-custom" style="background:var(--primary); color:white;" onclick="switchView('maids')">Get Service</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Commercial & Villas</h3>
+                    <div class="price-tag">₹35,000 <span style="font-size:14px; color:var(--text-muted)">/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>✓ Dedicated 2-Maid Crew</li>
+                        <li>✓ Specialized Care Support</li>
+                        <li>✓ Advanced Equipment Use</li>
+                        <li>✓ 24/7 Supervisor Support</li>
+                    </ul>
+                    <button class="btn-primary-custom" onclick="switchView('maids')">Get Service</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIEW: ABOUT US -->
+    <section id="view-about" class="view">
+        <div class="section">
+            <div class="section-header">
+                <h2>About HomeMaster & MaidEase</h2>
+                <p>We're a dedicated team committed to delivering spotless spaces with care, consistency, and professionalism.</p>
+            </div>
+            <div class="info-card">
+                <p style="font-size: 16px; margin-bottom: 20px;">Our approach is simple — quality service, trusted cleaners, and results you can see from the very first visit. Every professional undergoes strict police verification, background clearance, and practical skill evaluations.</p>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <h3>500+</h3>
+                        <p>Homes & Offices Cleaned</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>8+ Years</h3>
+                        <p>Of Trusted Service</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>250+</h3>
+                        <p>Regular Happy Clients</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>98%</h3>
+                        <p>Customer Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIEW: WISHLIST -->
+    <section id="view-wishlist" class="view">
+        <div class="section">
+            <div class="section-header">
+                <h2>Saved Favorite Maids ❤️</h2>
+                <p>Quick access to your shortlisted domestic professionals.</p>
+            </div>
+            <div class="grid" id="wishlistGrid">
+                <div style="color: var(--text-muted); text-align:center; grid-column:1/-1; padding:40px;">No favorite profiles shortlisted yet. Browse maids and tap 'Save to Wishlist'.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIEW: MY BOOKINGS -->
+    <section id="view-bookings" class="view">
+        <div class="section">
+            <div class="section-header">
+                <h2>Your Booking History & Active Roster</h2>
+                <p>Manage your scheduled shifts, view contract statuses, or cancel bookings easily.</p>
+            </div>
+            <div id="bookingsListContainer">
+                <div class="info-card">No active or past bookings recorded. Book a maid to start your roster.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIEW: AUTHENTICATION (Sign In & Register) -->
+    <section id="view-login" class="view">
+        <div class="auth-container">
+            <div id="loginFormCard">
+                <h2 style="margin-bottom: 20px; text-align: center;">Sign In to HomeMaster</h2>
+                <form onsubmit="event.preventDefault(); simulateLogin();">
+                    <div class="form-group"><label>Email Address</label><input type="email" id="loginEmailInput" class="form-control" required placeholder="client@domain.com"></div>
+                    <div class="form-group"><label>Password</label><input type="password" class="form-control" required placeholder="••••••••"></div>
+                    <button type="submit" class="btn-submit">Sign In</button>
+                </form>
+                <div class="auth-switch">Don't have an account? <a onclick="toggleAuth('register')">Register here</a></div>
+            </div>
+            <div id="registerFormCard" style="display: none;">
+                <h2 style="margin-bottom: 20px; text-align: center;">Create Account</h2>
+                <form onsubmit="event.preventDefault(); simulateRegister();">
+                    <div class="form-group"><label>Full Name</label><input type="text" id="regNameInput" class="form-control" required placeholder="John Doe"></div>
+                    <div class="form-group"><label>Email Address</label><input type="email" id="regEmailInput" class="form-control" required placeholder="client@domain.com"></div>
+                    <div class="form-group"><label>Password</label><input type="password" class="form-control" required placeholder="••••••••"></div>
+                    <button type="submit" class="btn-submit">Register Profile</button>
+                </form>
+                <div class="auth-switch">Already registered? <a onclick="toggleAuth('login')">Sign In here</a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIEW: ADMIN DASHBOARD PANEL -->
+    <section id="view-admin" class="view">
+        <div class="section">
+            <div id="adminLoginGate" class="auth-container">
+                <h2 style="margin-bottom: 20px; text-align: center;">Admin Portal Gate 🔒</h2>
+                <form onsubmit="event.preventDefault(); verifyAdmin();">
+                    <div class="form-group"><label>Admin Username</label><input type="text" id="adminUser" class="form-control" required value="admin"></div>
+                    <div class="form-group"><label>Security Password</label><input type="password" id="adminPass" class="form-control" required value="admin123"></div>
+                    <button type="submit" class="btn-submit">Access Dashboard</button>
+                </form>
+            </div>
+
+            <div id="adminDashboardPanel" style="display: none;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+                    <h2 class="section-title" style="margin-bottom:0;">Admin Control Center 🚀</h2>
+                    <button class="btn-details" style="border-color: #e74c3c; color: #e74c3c;" onclick="adminLogout()">Lock Admin</button>
+                </div>
+
+                <!-- Statistics Grid -->
+                <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-bottom: 30px;">
+                    <div class="info-card" style="margin-bottom:0; text-align:center;">
+                        <h3 id="statTotalMaids" style="font-size: 28px; color: var(--primary);">0</h3>
+                        <p style="color: var(--text-muted); font-size:14px;">Total Maids</p>
+                    </div>
+                    <div class="info-card" style="margin-bottom:0; text-align:center;">
+                        <h3 id="statPendingApprovals" style="font-size: 28px; color: #f39c12;">1</h3>
+                        <p style="color: var(--text-muted); font-size:14px;">Pending Profiles</p>
+                    </div>
+                    <div class="info-card" style="margin-bottom:0; text-align:center;">
+                        <h3 id="statTotalBookings" style="font-size: 28px; color: #2ecc71;">0</h3>
+                        <p style="color: var(--text-muted); font-size:14px;">Active Bookings</p>
+                    </div>
+                    <div class="info-card" style="margin-bottom:0; text-align:center;">
+                        <h3 id="statTotalUsers" style="font-size: 28px; color: #3498db;">2</h3>
+                        <p style="color: var(--text-muted); font-size:14px;">Registered Users</p>
+                    </div>
+                </div>
+
+                <!-- Admin Action Tabs -->
+                <div style="display: flex; gap: 8px; margin-bottom: 25px; border-bottom: 1px solid var(--border); padding-bottom: 15px; flex-wrap: wrap;">
+                    <button class="btn-details active" id="tabBtnMaids" onclick="switchAdminTab('maids')">Manage Maid Profiles</button>
+                    <button class="btn-details" id="tabBtnRequests" onclick="switchAdminTab('requests')">Hiring Requests & Bookings</button>
+                    <button class="btn-details" id="tabBtnUsers" onclick="switchAdminTab('users')">Manage Users</button>
+                    <button class="btn-details" id="tabBtnApprovals" onclick="switchAdminTab('approvals')">Approve/Reject Profiles</button>
+                    <button class="btn-details" id="tabBtnAdd" onclick="switchAdminTab('add')">+ Add Maid</button>
+                </div>
+
+                <!-- Tab Content: Maids List & Edit/Delete -->
+                <div id="adminTabMaids" class="admin-tab-content">
+                    <h3 style="margin-bottom: 15px;">View & Edit Maid Profiles</h3>
+                    <div id="adminMaidsTableContainer"></div>
+                </div>
+
+                <!-- Tab Content: Hiring Requests / Bookings -->
+                <div id="adminTabRequests" class="admin-tab-content" style="display:none;">
+                    <h3 style="margin-bottom: 15px;">Manage Hiring Requests & Booking Details</h3>
+                    <div id="adminBookingsTableContainer"></div>
+                </div>
+
+                <!-- Tab Content: Manage Users -->
+                <div id="adminTabUsers" class="admin-tab-content" style="display:none;">
+                    <h3 style="margin-bottom: 15px;">Registered Customer Users Directory</h3>
+                    <div id="adminUsersTableContainer"></div>
+                </div>
+
+                <!-- Tab Content: Approve / Reject Maid Profiles -->
+                <div id="adminTabApprovals" class="admin-tab-content" style="display:none;">
+                    <h3 style="margin-bottom: 15px;">Pending Maid Profile Applications for Approval</h3>
+                    <div id="adminApprovalsTableContainer"></div>
+                </div>
+
+                <!-- Tab Content: Add/Onboard Maid Form -->
+                <div id="adminTabAdd" class="admin-tab-content" style="display:none;">
+                    <div class="info-card" style="max-width: 600px;">
+                        <h3 style="margin-bottom: 15px;">Onboard New Professional Maid</h3>
+                        <form onsubmit="event.preventDefault(); handleAdminAddMaid();">
+                            <div class="form-group"><label>Full Name</label><input type="text" id="newMaidName" class="form-control" required placeholder="e.g. Sunita Devi"></div>
+                            <div class="form-group"><label>Category</label>
+                                <select id="newMaidCategory" class="form-control">
+                                    <option value="Cleaning">Cleaning</option>
+                                    <option value="Cooking">Cooking</option>
+                                    <option value="Baby Care">Baby Care</option>
+                                    <option value="Elder Care">Elder Care</option>
+                                </select>
+                            </div>
+                            <div class="form-group"><label>City / Location</label><input type="text" id="newMaidLocation" class="form-control" required placeholder="e.g. Mumbai"></div>
+                            <div class="form-group"><label>Service Type</label>
+                                <select id="newMaidType" class="form-control">
+                                    <option value="Full-time">Full-time</option>
+                                    <option value="Part-time">Part-time</option>
+                                </select>
+                            </div>
+                            <div class="form-group"><label>Monthly Salary Rate (₹)</label><input type="number" id="newMaidSalary" class="form-control" required placeholder="18000"></div>
+                            <div class="form-group"><label>Experience (Years)</label><input type="text" id="newMaidExp" class="form-control" required placeholder="5 Years"></div>
+                            <div class="form-group"><label>Profile Image URL</label><input type="url" id="newMaidImg" class="form-control" required value="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&auto=format&fit=crop"></div>
+                            <button type="submit" class="btn-submit">Publish Maid Profile</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL: MAID DETAILS, DYNAMIC SALARY CALCULATOR & BOOKING FORM -->
+    <div id="maidModal" class="modal-overlay">
+        <div class="modal-card">
+            <div id="modalContent"></div>
+            <div style="margin-top: 20px; text-align: right;">
+                <button type="button" class="btn-details" onclick="closeModal()" style="border-color:#ccc; color:#666;">Close Window</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL: EDIT MAID -->
+    <div id="editMaidModal" class="modal-overlay">
+        <div class="modal-card">
+            <h3>Edit Maid Profile</h3>
+            <form onsubmit="event.preventDefault(); saveEditedMaid();" style="margin-top:15px;">
+                <input type="hidden" id="editMaidId">
+                <div class="form-group"><label>Full Name</label><input type="text" id="editMaidName" class="form-control" required></div>
+                <div class="form-group"><label>Category</label>
+                    <select id="editMaidCategory" class="form-control">
+                        <option value="Cleaning">Cleaning</option>
+                        <option value="Cooking">Cooking</option>
+                        <option value="Baby Care">Baby Care</option>
+                        <option value="Elder Care">Elder Care</option>
+                    </select>
+                </div>
+                <div class="form-group"><label>Location</label><input type="text" id="editMaidLocation" class="form-control" required></div>
+                <div class="form-group"><label>Monthly Salary (₹)</label><input type="number" id="editMaidSalary" class="form-control" required></div>
+                <button type="submit" class="btn-submit">Save Changes</button>
+            </form>
+            <div style="margin-top: 15px; text-align: right;">
+                <button class="btn-details" onclick="document.getElementById('editMaidModal').style.display='none'">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 HomeMaster & MaidEase. All rights reserved. Premium Domestic Placement Platform.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
